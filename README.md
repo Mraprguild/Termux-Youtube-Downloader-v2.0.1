@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎬 MRAPRGUILD DOWNLOADER PRO
+# 🎬 Termux-Youtube-Downloader-v2.0.1
 
 ![Animated title](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=22D3EE&center=true&vCenter=true&width=440&lines=Termux+Downloader+Pro;Advanced+Media+Engine;8K+%7C+4K+%7C+HDR;Powered+by+yt-dlp+%2B+FFmpeg)
 
@@ -51,7 +51,10 @@ Mraprguild Downloader Pro combines Python, yt-dlp and FFmpeg in an interactive T
 
 ```bash
 pkg update -y && pkg upgrade -y
-pkg install -y python python-pip ffmpeg curl git unzip
+git clone https://github.com/Mraprguild/Termux-Youtube-Downloader.git
+cd Termux-Youtube-Downloader
+chmod +x install.sh ytd.sh uninstall.sh
+./install.sh
 termux-setup-storage
 ```
 
@@ -66,6 +69,7 @@ cd ~/storage/downloads
 unzip -o Termux-Youtube-Downloader-Pro-v2.0.1.zip
 cd Termux-Youtube-Downloader-Pro
 bash install.sh
+ytd
 ```
 
 If using the documentation-updated ZIP, substitute its actual filename. Running through Bash avoids executable permission restrictions on shared Android storage.
