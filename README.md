@@ -51,8 +51,8 @@ Mraprguild Downloader Pro combines Python, yt-dlp and FFmpeg in an interactive T
 
 ```bash
 pkg update -y && pkg upgrade -y
-git clone https://github.com/Mraprguild/Termux-Youtube-Downloader.git
-cd Termux-Youtube-Downloader
+git clone https://github.com/Mraprguild/Termux-Youtube-Downloader-v2.0.1.git
+cd Termux-Youtube-Downloader-v2.0.1
 chmod +x install.sh ytd.sh uninstall.sh
 ./install.sh
 termux-setup-storage
@@ -67,7 +67,7 @@ Save `Termux-Youtube-Downloader-Pro-v2.0.1.zip` in Android Downloads, then run:
 ```bash
 cd ~/storage/downloads
 unzip -o Termux-Youtube-Downloader-Pro-v2.0.1.zip
-cd Termux-Youtube-Downloader-Pro
+cd Termux-Youtube-Downloader-v2.0.1
 bash install.sh
 ytd
 ```
@@ -77,9 +77,8 @@ If using the documentation-updated ZIP, substitute its actual filename. Running 
 ### 3. Install from GitHub (after uploading this version)
 
 ```bash
-cd ~
-git clone https://github.com/Mraprguild/Termux-Youtube-Downloader.git
-cd Termux-Youtube-Downloader
+git clone https://github.com/Mraprguild/Termux-Youtube-Downloader-v2.0.1.git
+cd Termux-Youtube-Downloader-v2.0.1
 bash install.sh
 ```
 
