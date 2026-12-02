@@ -51,6 +51,7 @@ Mraprguild Downloader Pro combines Python, yt-dlp and FFmpeg in an interactive T
 
 ```bash
 pkg update -y && pkg upgrade -y
+pkg install git
 git clone https://github.com/Mraprguild/Termux-Youtube-Downloader-v2.0.1.git
 cd Termux-Youtube-Downloader-v2.0.1
 chmod +x install.sh ytd.sh uninstall.sh
