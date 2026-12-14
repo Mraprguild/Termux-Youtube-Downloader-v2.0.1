@@ -294,3 +294,9 @@ GitHub Actions runs unit tests and checks installer syntax. Live Android install
 ⭐ Star the repository if you find it useful.
 
 </div>
+
+## License and copyright
+
+Copyright (c) 2026 **MRAPRGUILD**. Original MRAPRGUILD-owned project code and documentation are provided under the [MIT License](LICENSE) (SPDX: MIT).
+
+The project uses **yt-dlp**, **FFmpeg** and other third-party tools, which remain subject to their own licenses; this repository's MIT license does not relicense those tools. Users must respect applicable media rights and platform terms.
